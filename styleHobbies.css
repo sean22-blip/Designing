@@ -1,0 +1,54 @@
+body{
+        background-color: rgb(165, 125, 92);
+        display: flex;
+        justify-content: space-around;
+        flex-wrap:wrap ;
+        padding: 20px;
+}
+
+/* #box1{
+    background-color: rgb(118, 53, 0);
+    font-size: 3em;
+    color:white;
+    width: 30vw;
+    height: 70vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    word-wrap:break-word;
+    overflow: hidden;
+} */
+#navBar {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    font-size: 40px;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+#navBar a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: black;
+}
+
+#navBar a:hover {
+    cursor: pointer;
+    color: blue;
+}
+.box{
+    text-align: center;
+    border-radius: 1em;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    box-sizing: border-box;
+     background-color: rgb(118, 53, 0);
+    font-size: 3em;
+    color:white;
+    width: 30vw;
+    height: 70vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    word-wrap:break-word;
+    overflow: hidden;
+    border-color: rgb(227, 157, 99);
+}

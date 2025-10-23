@@ -1,0 +1,19 @@
+/* TODO */
+button {
+    background-color: rgb(255, 173, 213);
+    border-color: rgb(252, 140, 158) ;
+    border-radius: 30px;
+    color:rgb(255, 255, 255);
+    padding: 20px 20px 20px 20px;
+}
+
+button:hover {
+    background-color: rgb(255, 95, 122);
+    border-color: rgb(67, 50, 53) solid;
+    cursor: pointer;
+    color: red;
+}
+
+body {
+    text-align: center;
+}

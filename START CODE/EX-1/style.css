@@ -1,0 +1,41 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+#Btn1{
+    padding:10px 10px 10px 10px;
+    border-radius: 30px;
+    color: white;
+    background-color:darkcyan;
+}
+#Btn2{
+    padding:10px 10px 10px 10px;
+    border-radius: 30px;
+    background-color:orange;
+}
+#Btn3{
+    padding:10px 10px 10px 10px;
+    border-radius: 30px;
+    color: white;
+    background-color:purple;
+}
+.DIV{
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px 10px 10px 10px;
+    margin: 30px;
+}
+button:hover{
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
